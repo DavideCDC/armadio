@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>La Pucceria · Pucce salentine ad Aprilia</title>
+  <meta name="description" content="Pucce salentine sfornate e farcite al momento ad Aprilia (LT). Menu, orari e ordini da asporto su WhatsApp.">
+  <meta name="theme-color" content="#F7F0E4">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="it_IT">
+  <meta property="og:title" content="La Pucceria · Pucce salentine ad Aprilia">
+  <meta property="og:description" content="Il pane del Salento sfornato al momento e farcito come si deve. Ordina su WhatsApp e passa a ritirare.">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#menu">Vai al menu</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="#top">
+        <svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true">
+          <circle cx="24" cy="24" r="24" fill="#B9472A"/>
+          <path d="M10 25c0-7 6.3-11 14-11s14 4 14 11c-4 1.6-24 1.6-28 0z" fill="#F7E2B8"/>
+          <path d="M9.5 27.6q2.5-2.2 5 0t5 0t5 0t5 0t5 0t4 0" fill="none" stroke="#A9C766" stroke-width="2.4" stroke-linecap="round"/>
+          <path d="M11 30.2c0 3.4 6 4.8 13 4.8s13-1.4 13-4.8z" fill="#F7E2B8"/>
+        </svg>
+        <span>
+          <span class="brand-name" data-c="nome">La Pucceria</span>
+          <span class="brand-sub">Aprilia</span>
+        </span>
+      </a>
+      <nav class="nav" aria-label="Sezioni">
+        <a href="#menu">Menu</a>
+        <a href="#puccia">La puccia</a>
+        <a href="#info">Orari e contatti</a>
+      </nav>
+      <a class="btn btn-primary btn-sm header-cta" data-link="tel" href="tel:+39XXXXXXXXXX">
+        <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
+        Chiama
+      </a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="wrap">
+        <div class="hero-text">
+          <p class="eyebrow">Puccia salentina · Aprilia</p>
+          <h1>Il pane del Salento, <em>sfornato</em> ad Aprilia.</h1>
+          <p class="lead">Impasto fatto da noi, cotto al momento e farcito con salumi, formaggi e verdure di Puglia e del Lazio. Da portare via o da gustare sul posto.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#menu">Scopri il menu</a>
+            <a class="btn btn-ghost" data-link="whatsapp" href="https://wa.me/39XXXXXXXXXX" target="_blank" rel="noopener">
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 8.6 8.6 0 0 1-3.9-.9L3 21l2-5.1a8.4 8.4 0 0 1-.9-3.9 8.5 8.5 0 0 1 8.4-8.5h.5A8.5 8.5 0 0 1 21 11z"/></svg>
+              Ordina su WhatsApp
+            </a>
+          </div>
+          <p class="status" data-stato><span class="status-dot"></span><span class="status-text">Orari in fondo alla pagina</span></p>
+        </div>
+
+        <div class="hero-art">
+          <svg viewBox="0 0 440 340" role="img" aria-label="Illustrazione di una puccia farcita">
+            <defs>
+              <radialGradient id="sun" cx="42%" cy="38%" r="65%">
+                <stop offset="0" stop-color="#F8E6C2"/>
+                <stop offset="1" stop-color="#EFCB8E"/>
+              </radialGradient>
+              <linearGradient id="crust" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#E6A955"/>
+                <stop offset=".6" stop-color="#C98535"/>
+                <stop offset="1" stop-color="#A8652A"/>
+              </linearGradient>
+              <linearGradient id="crust-b" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#D99A4C"/>
+                <stop offset="1" stop-color="#A5652A"/>
+              </linearGradient>
+            </defs>
+            <circle cx="220" cy="172" r="152" fill="url(#sun)"/>
+            <g fill="none" stroke="#FFFDF8" stroke-width="5" stroke-linecap="round" opacity=".9" transform="translate(0 34)">
+              <path d="M170 82c-9-10 9-18 0-28s9-18 0-28"/>
+              <path d="M220 74c-9-10 9-18 0-28s9-18 0-28"/>
+              <path d="M270 82c-9-10 9-18 0-28s9-18 0-28"/>
+            </g>
+            <ellipse cx="220" cy="306" rx="172" ry="15" fill="#2A1C13" opacity=".14"/>
+            <!-- pane sotto -->
+            <path d="M55 236c0 38 75 60 165 60s165-22 165-60z" fill="url(#crust-b)"/>
+            <!-- crudo -->
+            <path d="M44 236q16-16 32 0t32 0t32 0t32 0t32 0t32 0t32 0t32 0t32 0t32 0t32 0v8H44z" fill="#E59A90"/>
+            <!-- mozzarella -->
+            <path d="M48 226q14-13 28 0t28 0t28 0t28 0t28 0t28 0t28 0t28 0t28 0t28 0t28 0t28 0v10H48z" fill="#FCF7EE"/>
+            <!-- pomodoro -->
+            <g>
+              <circle cx="104" cy="218" r="16" fill="#C8372A"/><circle cx="104" cy="218" r="10" fill="#E35B45"/>
+              <circle cx="178" cy="221" r="16" fill="#C8372A"/><circle cx="178" cy="221" r="10" fill="#E35B45"/>
+              <circle cx="258" cy="219" r="16" fill="#C8372A"/><circle cx="258" cy="219" r="10" fill="#E35B45"/>
+              <circle cx="334" cy="221" r="16" fill="#C8372A"/><circle cx="334" cy="221" r="10" fill="#E35B45"/>
+            </g>
+            <!-- rucola -->
+            <path d="M40 212q10-18 20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0v10H40z" fill="#5C7A2B"/>
+            <!-- pane sopra -->
+            <path d="M44 208C44 154 128 128 220 128s176 26 176 80c-56 15-296 15-352 0z" fill="url(#crust)"/>
+            <path d="M44 208c56 15 296 15 352 0" fill="none" stroke="#A5652A" stroke-width="3" opacity=".45"/>
+            <ellipse cx="168" cy="152" rx="70" ry="11" fill="#fff" opacity=".22" transform="rotate(-6 168 152)"/>
+            <g fill="#FFF6E6" opacity=".85" transform="translate(0 30) scale(1 .85)" transform-origin="220 130">
+              <circle cx="150" cy="116" r="2.5"/><circle cx="176" cy="108" r="2"/><circle cx="206" cy="104" r="3"/>
+              <circle cx="240" cy="108" r="2"/><circle cx="268" cy="117" r="2.5"/><circle cx="192" cy="122" r="1.8"/>
+              <circle cx="228" cy="124" r="2.2"/><circle cx="128" cy="132" r="2"/><circle cx="292" cy="130" r="2"/>
+              <circle cx="254" cy="134" r="1.6"/><circle cx="314" cy="146" r="1.8"/><circle cx="108" cy="150" r="1.6"/>
+            </g>
+          </svg>
+          <p class="sticker" aria-hidden="true">Farcita<br>al momento</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- MENU -->
+    <section class="section menu" id="menu" aria-labelledby="menu-title">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">Il menu</p>
+          <h2 id="menu-title">Scegli la tua puccia</h2>
+          <p>Ogni puccia è farcita al momento: togliamo o aggiungiamo quello che vuoi. Mettila nell'ordine, mandacelo su WhatsApp e passa a ritirarla.</p>
+        </div>
+
+        <nav class="chips" aria-label="Categorie del menu">
+          <a href="#m-classiche">Classiche</a>
+          <a href="#m-casa">Della casa</a>
+          <a href="#m-veg">Vegetariane</a>
+          <a href="#m-dolci">Dolci</a>
+          <a href="#m-bere">Da bere</a>
+        </nav>
+
+        <!-- Il prezzo dentro .price è l'unica fonte: il carrello lo legge da lì. -->
+        <div class="menu-cat" id="m-classiche">
+          <h3 class="cat-title">Le classiche</h3>
+          <ul class="dishes">
+            <li class="dish" data-id="salentina">
+              <div class="dish-head"><h4>Salentina</h4><span class="price">7,50 €</span></div>
+              <p>Pomodoro fresco, mozzarella, prosciutto crudo, rucola, olio extravergine.</p>
+              <div class="dish-foot"><span class="tags"><span class="tag tag-casa">La più amata</span></span><button class="add" type="button">+ Aggiungi</button></div>
+            </li>
+            <li class="dish" data-id="mortadella">
+              <div class="dish-head"><h4>Mortadella e stracciatella</h4><span class="price">8,50 €</span></div>
+              <p>Mortadella, stracciatella pugliese, granella di pistacchio.</p>
+              <div class="dish-foot"><span class="tags"></span><button class="add" type="button">+ Aggiungi</button></div>
+            </li>
+            <li class="dish" data-id="tonno">
+              <div class="dish-head"><h4>Tonno e Tropea</h4><span class="price">7,50 €</span></div>
+              <p>Tonno, pomodoro, cipolla rossa di Tropea, olive nere, origano.</p>
+              <div class="dish-foot"><span class="tags"></span><button class="add" type="button">+ Aggiungi</button></div>
+            </li>
+            <li class="dish" data-id="salsiccia">
+              <div class="dish-head"><h4>Salsiccia e cime di rapa</h4><span class="price">8,50 €</span></div>
+              <p>Salsiccia alla brace, cime di rapa ripassate, provola affumicata.</p>
+              <div class="dish-foot"><span class="tags"></span><button class="add" type="button">+ Aggiungi</button></div>
+            </li>
+            <li class="dish" data-id="diavola">
+              <div class="dish-head"><h4>Diavola</h4><span class="price">8,00 €</span></div>
+              <p>Salame piccante, scamorza, peperoni arrostiti, peperoncino.</p>
+              <div class="dish-foot"><span class="tags"><span class="tag tag-hot">Piccante</span></span><button class="add" type="button">+ Aggiungi</button></div>
+            </li>
+          </ul>
+        </div>
+
+        <div class="menu-cat" id="m-casa">
+          <h3 class="cat-title">Della casa <small>il Salento incontra il Lazio</small></h3>
+          <ul class="dishes">
+            <li class="dish" data-id="aprilia">
+              <div class="dish-head"><h4>Aprilia</h4><span class="price">9,00 €</span></div>
+              <p>Porchetta di Ariccia, cicoria ripassata, pecorino romano.</p>
+              <div class="dish-foot"><span class="tags"><span class="tag tag-casa">Della casa</span></span><button class="add" type="button">+ Aggiungi</button></div>
+            </li>
+            <li class="dish" data-id="martina">
+              <div class="dish-head"><h4>Martina Franca</h4><span class="price">9,50 €</span></div>
+              <p>Capocollo di Martina Franca, burrata, pomodori secchi, rucola.</p>
+              <div class="dish-foot"><span class="tags"></span><button class="add" type="button">+ Aggiungi</button></div>
+            </li>
+            <li class="dish" data-id="polpo">
+              <div class="dish-head"><h4>Polpo alla pignata</h4><span class="price">11,00 €</span></div>
+              <p>Polpo cotto lentamente nel pomodoro, patate, olive, prezzemolo.</p>
+              <div class="dish-foot"><span class="tags"></span><button class="add" type="button">+ Aggiungi</button></div>
+            </li>
+            <li class="dish" data-id="bombette">
+              <div class="dish-head"><h4>Bombette</h4><span class="price">10,00 €</span></div>
+              <p>Bombette di capocollo alla brace, caciocavallo, cipolla caramellata.</p>
+              <div class="dish-foot"><span class="tags"></span><button class="add" type="button">+ Aggiungi</button></div>
+            </li>
+          </ul>
+        </div>
+
+        <div class="menu-cat" id="m-veg">
+          <h3 class="cat-title">Vegetariane</h3>
+          <ul class="dishes">
+            <li class="dish" data-id="ortolana">
+              <div class="dish-head"><h4>Ortolana</h4><span class="price">8,00 €</span></div>
+              <p>Melanzane e zucchine grigliate, peperoni, scamorza, pesto di basilico.</p>
+              <div class="dish-foot"><span class="tags"><span class="tag tag-veg">Veg</span></span><button class="add" type="button">+ Aggiungi</button></div>
+            </li>
+            <li class="dish" data-id="burrata">
+              <div class="dish-head"><h4>Burrata e pomodorini</h4><span class="price">8,50 €</span></div>
+              <p>Burrata pugliese, pomodorini confit, basilico, olio extravergine.</p>
+              <div class="dish-foot"><span class="tags"><span class="tag tag-veg">Veg</span></span><button class="add" type="button">+ Aggiungi</button></div>
+            </li>
+            <li class="dish" data-id="uliata">
+              <div class="dish-head"><h4>Uliata</h4><span class="price">7,00 €</span></div>
+              <p>Impasto con olive nere, pomodoro, cacioricotta, origano. La puccia della tradizione.</p>
+              <div class="dish-foot"><span class="tags"><span class="tag tag-veg">Veg</span></span><button class="add" type="button">+ Aggiungi</button></div>
+            </li>
+          </ul>
+        </div>
+
+        <div class="menu-cat" id="m-dolci">
+          <h3 class="cat-title">Dolci</h3>
+          <ul class="dishes">
+            <li class="dish" data-id="dolce">
+              <div class="dish-head"><h4>Puccia dolce</h4><span class="price">5,00 €</span></div>
+              <p>Crema di nocciole e granella di nocciole tostate.</p>
+              <div class="dish-foot"><span class="tags"></span><button class="add" type="button">+ Aggiungi</button></div>
+            </li>
+            <li class="dish" data-id="pasticciotto">
+              <div class="dish-head"><h4>Pasticciotto leccese</h4><span class="price">2,50 €</span></div>
+              <p>Frolla friabile e crema pasticcera.</p>
+              <div class="dish-foot"><span class="tags"></span><button class="add" type="button">+ Aggiungi</button></div>
+            </li>
+          </ul>
+        </div>
+
+        <div class="menu-cat" id="m-bere">
+          <h3 class="cat-title">Da bere</h3>
+          <ul class="dishes dishes-compact">
+            <li class="dish" data-id="acqua">
+              <div class="dish-head"><h4>Acqua</h4><span class="price">1,00 €</span></div>
+              <p>Naturale o frizzante, 50 cl.</p>
+              <div class="dish-foot"><span class="tags"></span><button class="add" type="button">+ Aggiungi</button></div>
+            </li>
+            <li class="dish" data-id="bibite">
+              <div class="dish-head"><h4>Bibite</h4><span class="price">2,50 €</span></div>
+              <p>In lattina, 33 cl.</p>
+              <div class="dish-foot"><span class="tags"></span><button class="add" type="button">+ Aggiungi</button></div>
+            </li>
+            <li class="dish" data-id="birra">
+              <div class="dish-head"><h4>Birra artigianale pugliese</h4><span class="price">5,00 €</span></div>
+              <p>Bottiglia da 33 cl.</p>
+              <div class="dish-foot"><span class="tags"></span><button class="add" type="button">+ Aggiungi</button></div>
+            </li>
+            <li class="dish" data-id="caffe">
+              <div class="dish-head"><h4>Caffè leccese</h4><span class="price">2,50 €</span></div>
+              <p>Espresso con ghiaccio e latte di mandorla.</p>
+              <div class="dish-foot"><span class="tags"></span><button class="add" type="button">+ Aggiungi</button></div>
+            </li>
+          </ul>
+        </div>
+
+        <p class="menu-note">Prezzi IVA inclusa. Ingredienti extra da 1,00 €. Allergeni (Reg. UE 1169/2011): chiedi al personale o scrivici su WhatsApp prima di ordinare.</p>
+      </div>
+    </section>
+
+    <!-- LA PUCCIA -->
+    <section class="section story" id="puccia" aria-labelledby="puccia-title">
+      <div class="wrap">
+        <div class="story-text">
+          <p class="eyebrow">La puccia</p>
+          <h2 id="puccia-title">Un pane semplice, fatto come in Salento</h2>
+          <p>Nel Salento la puccia è il pane di tutti i giorni: un disco di pasta lievitata che in forno si gonfia, resta morbido dentro e croccante fuori. Si apre ancora calda e si farcisce con quello che c'è di buono.</p>
+          <p>Ad Aprilia la prepariamo così, ogni giorno, con ingredienti scelti tra Puglia e Lazio: dal capocollo di Martina Franca alla porchetta di Ariccia.</p>
+        </div>
+        <ul class="points">
+          <li class="point">
+            <span class="point-icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21V7"/><path d="M12 11c-3 0-4-2-4-4 3 0 4 2 4 4zM12 11c3 0 4-2 4-4-3 0-4 2-4 4zM12 16c-3 0-4-2-4-4 3 0 4 2 4 4zM12 16c3 0 4-2 4-4-3 0-4 2-4 4zM12 7c-1.5-1-1.5-3 0-4 1.5 1 1.5 3 0 4z"/></svg></span>
+            <div><h3>Impasto fatto da noi</h3><p>Farina, acqua, lievito e sale. Lievitazione lunga per un pane leggero e digeribile.</p></div>
+          </li>
+          <li class="point">
+            <span class="point-icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22a6 6 0 0 0 6-6c0-4-3-6-4-9-1 2-2 3-3 3 0-2 0-4-1-7-2 3-4 7-4 13a6 6 0 0 0 6 6z"/></svg></span>
+            <div><h3>Cotta al momento</h3><p>Esce dal forno quando la ordini: crosta sottile, cuore morbido, profumo di pane appena fatto.</p></div>
+          </li>
+          <li class="point">
+            <span class="point-icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20C9 15 13 10 20 4"/><path d="M8.5 15.5c-2.5-.5-3.5-2.5-3-5 2.5.5 3.5 2.5 3 5zM13 11c.5-2.5 2.5-3.5 5-3-.5 2.5-2.5 3.5-5 3z"/><circle cx="16" cy="15" r="2.5"/></svg></span>
+            <div><h3>Puglia e Lazio</h3><p>Salumi e formaggi pugliesi insieme ai prodotti di casa nostra: porchetta, pecorino romano, cicoria.</p></div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ORARI E CONTATTI -->
+    <section class="section info" id="info" aria-labelledby="orari-title">
+      <div class="wrap">
+        <div>
+          <h2 id="orari-title">Orari</h2>
+          <p class="status" data-stato><span class="status-dot"></span><span class="status-text"></span></p>
+          <table class="hours">
+            <caption class="sr-only">Orari di apertura settimanali</caption>
+            <tbody id="orari-tabella"></tbody>
+          </table>
+        </div>
+        <div>
+          <h2>Dove siamo</h2>
+          <address class="address" data-c="indirizzo">Via [da inserire], 04011 Aprilia (LT)</address>
+          <div class="contact-list">
+            <a class="btn btn-light" data-link="maps" href="https://www.google.com/maps/search/?api=1&amp;query=Aprilia" target="_blank" rel="noopener">
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              Apri in Google Maps
+            </a>
+            <a class="btn btn-outline-light" data-link="tel" href="tel:+39XXXXXXXXXX">
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
+              <span data-c="telefono">+39 XXX XXX XXXX</span>
+            </a>
+            <a class="btn btn-outline-light" data-link="whatsapp" href="https://wa.me/39XXXXXXXXXX" target="_blank" rel="noopener">
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 8.6 8.6 0 0 1-3.9-.9L3 21l2-5.1a8.4 8.4 0 0 1-.9-3.9 8.5 8.5 0 0 1 8.4-8.5h.5A8.5 8.5 0 0 1 21 11z"/></svg>
+              WhatsApp
+            </a>
+            <a class="btn btn-outline-light" data-link="instagram" href="#" target="_blank" rel="noopener" hidden>Instagram</a>
+          </div>
+          <p class="info-note">Asporto e ordini su WhatsApp: scegli dal menu, scrivici l'orario e passa a ritirare.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>© <span data-c="anno">2026</span> <span data-c="nome">La Pucceria</span> · <span data-c="indirizzo">Via [da inserire], 04011 Aprilia (LT)</span></p>
+      <p>P. IVA <span data-c="piva">XXXXXXXXXXX</span></p>
+    </div>
+  </footer>
+
+  <!-- ORDINE -->
+  <div class="cartbar" id="cartbar" hidden>
+    <button class="cartbar-btn" id="cartbar-btn" type="button">
+      <span class="cartbar-n" id="cartbar-n">0</span>
+      <span>Il tuo ordine</span>
+      <strong class="cartbar-tot" id="cartbar-tot">0,00 €</strong>
+      <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+    </button>
+  </div>
+
+  <dialog class="cart" id="ordine" aria-labelledby="ordine-title">
+    <div class="cart-inner">
+      <div class="cart-top">
+        <h2 id="ordine-title">Il tuo ordine</h2>
+        <button class="icon-btn" type="button" data-close aria-label="Chiudi">×</button>
+      </div>
+      <ul class="cart-list" id="ordine-lista"></ul>
+      <p class="cart-sum"><span>Totale</span><strong id="ordine-tot">0,00 €</strong></p>
+      <form class="order-form" id="ordine-form">
+        <div class="form-row">
+          <label>Nome <input name="nome" required autocomplete="given-name"></label>
+          <label>Ritiro alle <input name="ora" type="time" required></label>
+        </div>
+        <label>Note <textarea name="note" rows="2" placeholder="Es. senza cipolla, una tagliata a metà"></textarea></label>
+        <button class="btn btn-primary btn-block" type="submit">Invia l'ordine su WhatsApp</button>
+        <p class="fine">Ti confermiamo l'ordine su WhatsApp. Paghi al ritiro. <button class="link-btn" type="button" id="svuota">Svuota ordine</button></p>
+      </form>
+    </div>
+  </dialog>
+</body>
+</html>
